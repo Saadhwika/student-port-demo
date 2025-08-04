@@ -1,0 +1,7 @@
+name: b.saadhwika
+college: Aditya degree college
+course:  data science
+email: saadhwika.bh1@gmail.com
+roll no. : 17
+suc code: 2343230044
+ccc
